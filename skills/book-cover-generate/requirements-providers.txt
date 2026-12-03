@@ -1,0 +1,4 @@
+# Optional providers for real AI image generation.
+# Install only what you need.
+openai>=1.0.0
+google-genai>=0.7.0

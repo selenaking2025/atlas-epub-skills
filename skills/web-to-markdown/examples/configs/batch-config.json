@@ -1,0 +1,23 @@
+{
+  "project": "local-fixture-demo",
+  "output_dir": "./outputs/local-fixture-demo",
+  "articles": [
+    {
+      "url": "file://REPLACE_WITH_ABSOLUTE_PATH/examples/html/sample-article.html",
+      "title": "Sample Article"
+    }
+  ],
+  "fetch": {
+    "allow_file_urls": true,
+    "delay": 0
+  },
+  "extraction": {
+    "mode": "auto"
+  },
+  "assets": {
+    "download_images": false
+  },
+  "output": {
+    "save_raw": true
+  }
+}

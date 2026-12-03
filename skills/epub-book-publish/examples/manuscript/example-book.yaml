@@ -1,0 +1,59 @@
+metadata:
+  title: 把内容发布成电子书
+  subtitle: 从 Markdown 归档到 EPUB
+  author: Atlas Skills
+  language: zh-CN
+  description: 一本用于验证 epub-book-publish skill 的示例小书。
+  publisher: Atlas Skills
+  subjects:
+    - EPUB
+    - Markdown
+    - Publishing
+preface:
+  title: 序言
+  markdown: |
+    这本小书演示如何把结构化内容发布为 EPUB。
+
+    它先固定目录，再生成可验证的出版包。
+parts:
+  - title: 第一部分 内容准备
+    chapters:
+      - title: 第1章 为什么要标准化归档
+        summary: 标准归档让后续翻译、封面设计和出版都更稳定。
+        markdown: |
+          内容生产链路的第一步不是写 EPUB，而是保证输入结构稳定。
+
+          ## 输入协议
+
+          `manifest.json` 和 `content/*.md` 是后续技能共享的基础。
+
+          ## 输出协议
+
+          出版阶段应该输出 EPUB、报告和规范化 manuscript。
+      - title: 第2章 从章节到图书
+        markdown: |
+          章节需要被组织成一本书，而不是简单拼接。
+
+          - 每章有清晰标题
+          - 来源信息被保留
+          - 目录可导航
+  - title: 第二部分 发布校验
+    chapters:
+      - title: 第3章 EPUB 结构
+        markdown: |
+          一个 EPUB 至少需要 `mimetype`、`container.xml`、`content.opf` 和导航文档。
+
+          ```text
+          mimetype
+          META-INF/container.xml
+          OPS/content.opf
+          OPS/nav.xhtml
+          ```
+appendices:
+  - title: 附录 A 检查清单
+    markdown: |
+      发布前检查：
+
+      1. 标题和作者是否正确。
+      2. 封面是否嵌入。
+      3. 目录是否可导航。

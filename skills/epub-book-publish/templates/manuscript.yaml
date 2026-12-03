@@ -1,0 +1,17 @@
+metadata:
+  title: My Book
+  subtitle: From archive to publication
+  author: Author Name
+  language: zh-CN
+  description: A publication-ready book built from a content archive.
+  toc_mode: logical
+preface:
+  title: 前言
+  source_path: front-matter/preface.md
+parts:
+  - title: 第一部分：基础与背景
+    chapters:
+      - title: Chapter 1
+        markdown: |
+          Chapter body.
+appendices: []

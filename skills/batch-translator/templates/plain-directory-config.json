@@ -1,0 +1,8 @@
+{
+  "src": "./source-markdown",
+  "dst": "./outputs/source-markdown-zh/content",
+  "target_lang": "简体中文",
+  "provider": "gemini",
+  "workers": 4,
+  "glob": "*.md"
+}

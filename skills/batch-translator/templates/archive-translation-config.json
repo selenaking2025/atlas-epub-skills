@@ -1,0 +1,12 @@
+{
+  "archive_dir": "../web-to-markdown/outputs/source-archive",
+  "output_dir": "./outputs/source-archive-zh",
+  "target_lang": "简体中文",
+  "source_lang": "auto",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "workers": 4,
+  "style": "publishing",
+  "max_chars_per_chunk": 6000,
+  "glossary": "./examples/glossaries/ai-terms.json"
+}

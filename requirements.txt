@@ -1,0 +1,11 @@
+# Core runtime dependencies for the Atlas EPUB publishing skills suite.
+# For optional media/document conversion (mark-everything-down) or provider SDKs,
+# install each skill's own requirements file as needed.
+
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+html2text>=2024.2.26
+lxml>=5.0.0
+PyYAML>=6.0.1
+Pillow>=10.0
+Markdown>=3.6

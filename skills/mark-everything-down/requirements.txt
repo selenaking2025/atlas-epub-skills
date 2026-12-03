@@ -1,0 +1,4 @@
+markitdown[docx,pdf,pptx,audio-transcription,youtube-transcription]>=0.1.2
+pymupdf>=1.24.0
+beautifulsoup4>=4.12.0
+markdownify>=0.13.1

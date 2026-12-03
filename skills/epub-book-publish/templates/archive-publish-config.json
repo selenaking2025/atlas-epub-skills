@@ -1,0 +1,14 @@
+{
+  "archive_dir": "examples/archive",
+  "title": "Archive Example Book",
+  "subtitle": "From Markdown archive to EPUB",
+  "author": "Atlas Skills",
+  "language": "zh-CN",
+  "description": "A sample book built from an Atlas content archive.",
+  "toc_mode": "logical",
+  "preface_mode": "professional",
+  "audience": "Readers who want a structured view of the workflow.",
+  "output": "outputs/archive-example/archive-example.epub",
+  "output_dir": "outputs/archive-example",
+  "css_profile": "auto"
+}

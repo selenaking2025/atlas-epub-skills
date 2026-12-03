@@ -1,0 +1,17 @@
+{
+  "output_contract": "atlas-content-archive-v1",
+  "title": "示例归档书",
+  "language": "zh-CN",
+  "documents": [
+    {
+      "title": "第一篇：内容归档",
+      "content_path": "content/001-content-archive.md",
+      "source_url": "https://example.com/content-archive"
+    },
+    {
+      "title": "第二篇：出版流程",
+      "content_path": "content/002-publishing-flow.md",
+      "source_url": "https://example.com/publishing-flow"
+    }
+  ]
+}

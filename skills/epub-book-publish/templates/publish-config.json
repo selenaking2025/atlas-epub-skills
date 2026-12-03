@@ -1,0 +1,6 @@
+{
+  "input": "examples/manuscript/example-book.yaml",
+  "output": "outputs/example-book/example-book.epub",
+  "output_dir": "outputs/example-book",
+  "css_profile": "auto"
+}

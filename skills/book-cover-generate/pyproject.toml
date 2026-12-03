@@ -1,0 +1,8 @@
+[project]
+name = "atlas-book-cover-generate-ai-native"
+version = "0.3.0"
+description = "AI-native book cover generation skill with style recommendations and text-review verification"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["scripts"]

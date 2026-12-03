@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mark Everything Down"
+  short_description: "Convert documents, audio, and YouTube to Markdown"
+  default_prompt: "Use $mark-everything-down to convert this file or YouTube URL into a portable Markdown archive."

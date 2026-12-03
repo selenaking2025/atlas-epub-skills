@@ -1,0 +1,24 @@
+{
+  "name": "atlas-epub-skills",
+  "version": "1.0.0",
+  "description": "A composable 5-skill publishing pipeline that turns webpages, newsletters, or local documents/books into translated, cover-designed, validated EPUB ebooks.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Atlas EPUB Skills",
+    "shortDescription": "Turn webpages or local books into translated, publication-ready EPUB ebooks.",
+    "longDescription": "A contract-driven Agent Skills suite covering web capture, local document conversion, resume-safe batch translation, AI-native book cover generation, and validated EPUB publishing.",
+    "developerName": "Atlas",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write",
+      "Automation"
+    ],
+    "defaultPrompt": [
+      "Archive a blog or article collection into Markdown and publish it as an EPUB.",
+      "Convert a local EPUB or PDF to Markdown, batch-translate it, and rebuild a Chinese EPUB.",
+      "Generate AI-native book cover concepts and compile a validated EPUB package."
+    ],
+    "brandColor": "#0F766E"
+  }
+}

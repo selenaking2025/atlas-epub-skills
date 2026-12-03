@@ -1,0 +1,32 @@
+[
+  {
+    "name": "web-to-markdown",
+    "namespace": "atlas",
+    "canonical_name": "atlas-web-to-markdown",
+    "path": "./skills/web-to-markdown"
+  },
+  {
+    "name": "mark-everything-down",
+    "namespace": "atlas",
+    "canonical_name": "atlas-mark-everything-down",
+    "path": "./skills/mark-everything-down"
+  },
+  {
+    "name": "batch-translator",
+    "namespace": "atlas",
+    "canonical_name": "atlas-batch-translator",
+    "path": "./skills/batch-translator"
+  },
+  {
+    "name": "book-cover-generate",
+    "namespace": "atlas",
+    "canonical_name": "atlas-book-cover-generate",
+    "path": "./skills/book-cover-generate"
+  },
+  {
+    "name": "epub-book-publish",
+    "namespace": "atlas",
+    "canonical_name": "atlas-epub-book-publish",
+    "path": "./skills/epub-book-publish"
+  }
+]

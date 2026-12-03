@@ -1,0 +1,14 @@
+[project]
+name = "atlas-web-to-markdown"
+version = "1.0.0"
+description = "Atlas URL-to-Markdown capture skill"
+requires-python = ">=3.10"
+dependencies = [
+  "requests>=2.31.0",
+  "beautifulsoup4>=4.12.0",
+  "html2text>=2024.2.26",
+  "lxml>=5.0.0"
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["scripts"]

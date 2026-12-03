@@ -1,0 +1,28 @@
+{
+  "project": "single-article",
+  "output_dir": "./outputs/single-article",
+  "urls": [
+    "https://example.com/article"
+  ],
+  "fetch": {
+    "timeout": 30,
+    "retry": 2,
+    "delay": 0.3
+  },
+  "extraction": {
+    "mode": "auto",
+    "body_width": 0,
+    "ignore_images": false,
+    "ignore_links": false
+  },
+  "assets": {
+    "download_images": true,
+    "image_timeout": 15,
+    "image_max_size_mb": 10,
+    "image_retry": 2
+  },
+  "output": {
+    "save_raw": false,
+    "overwrite": false
+  }
+}

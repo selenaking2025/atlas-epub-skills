@@ -1,0 +1,39 @@
+{
+  "project": "example-collection",
+  "output_dir": "./outputs/example-collection",
+  "articles": [
+    {
+      "url": "https://example.com/article-a",
+      "title": "Article A"
+    },
+    {
+      "url": "https://example.com/article-b",
+      "title": "Article B"
+    }
+  ],
+  "concurrency": {
+    "article_workers": 4,
+    "image_workers": 6
+  },
+  "fetch": {
+    "timeout": 30,
+    "retry": 2,
+    "delay": 0.2
+  },
+  "extraction": {
+    "mode": "auto",
+    "body_width": 0,
+    "ignore_images": false,
+    "ignore_links": false
+  },
+  "assets": {
+    "download_images": false,
+    "image_timeout": 15,
+    "image_retry": 2,
+    "image_max_size_mb": 10
+  },
+  "output": {
+    "save_raw": false,
+    "overwrite": false
+  }
+}
